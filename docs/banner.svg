@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">yt-migrate</title>
+  <desc id="bannerDesc">Move your YouTube library between accounts.</desc>
+
+  <defs>
+    <linearGradient id="bannerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1322"/>
+      <stop offset="1" stop-color="#0f1d32"/>
+    </linearGradient>
+    <linearGradient id="bannerAvatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#4c8dff"/>
+    </linearGradient>
+    <marker id="bannerArrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#4c8dff"/>
+    </marker>
+    <marker id="bannerArrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#38b6d6"/>
+    </marker>
+    <marker id="bannerArrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="320" fill="url(#bannerBg)"/>
+  <rect x="1" y="1" width="1198" height="318" fill="none" stroke="#1d2c44"/>
+  <circle cx="1110" cy="18" r="150" fill="#2dd4bf" fill-opacity="0.045"/>
+  <circle cx="372" cy="332" r="130" fill="#4c8dff" fill-opacity="0.05"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="68" y="72" font-size="42" font-weight="700" letter-spacing="-0.6" fill="#e9f0fb">yt-migrate</text>
+    <text x="69" y="102" font-size="17" fill="#94a7c4">Move your YouTube library between accounts</text>
+    <text x="1132" y="56" text-anchor="end" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#6f88a8">LOCAL-ONLY · ZERO DEPENDENCIES</text>
+
+    <!-- Source library cards -->
+    <g>
+      <rect x="92" y="126" width="200" height="136" rx="14" fill="#0c1728" stroke="#1f2f49"/>
+      <rect x="80" y="140" width="208" height="136" rx="14" fill="#0e1a2d" stroke="#22334f"/>
+      <rect x="68" y="154" width="216" height="136" rx="14" fill="#111f34" stroke="#2b3f5f"/>
+    </g>
+
+    <text x="84" y="179" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#7e95b4">YOUTUBE LIBRARY</text>
+
+    <g>
+      <rect x="84" y="192" width="42" height="24" rx="5" fill="#1b2d48"/>
+      <path d="M100 197 L111 204 L100 211 Z" fill="#4c8dff"/>
+      <rect x="138" y="196" width="126" height="7" rx="3.5" fill="#334966"/>
+      <rect x="138" y="207" width="82" height="5" rx="2.5" fill="#263a57"/>
+    </g>
+    <g>
+      <rect x="84" y="224" width="42" height="24" rx="5" fill="#1b2d48"/>
+      <path d="M100 229 L111 236 L100 243 Z" fill="#2dd4bf"/>
+      <rect x="138" y="228" width="108" height="7" rx="3.5" fill="#334966"/>
+      <rect x="138" y="239" width="64" height="5" rx="2.5" fill="#263a57"/>
+    </g>
+    <g>
+      <rect x="84" y="256" width="42" height="24" rx="5" fill="#1b2d48"/>
+      <path d="M100 261 L111 268 L100 275 Z" fill="#38b6d6"/>
+      <rect x="138" y="260" width="120" height="7" rx="3.5" fill="#334966"/>
+      <rect x="138" y="271" width="90" height="5" rx="2.5" fill="#263a57"/>
+    </g>
+
+    <!-- Flow arrows -->
+    <path d="M424 166 H792" stroke="#4c8dff" stroke-width="4" stroke-linecap="round" marker-end="url(#bannerArrowBlue)"/>
+    <path d="M424 203 H792" stroke="#38b6d6" stroke-width="4" stroke-linecap="round" marker-end="url(#bannerArrowCyan)"/>
+    <path d="M424 240 H792" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" marker-end="url(#bannerArrowTeal)"/>
+
+    <!-- Target account -->
+    <rect x="884" y="126" width="248" height="164" rx="16" fill="#101b2d" stroke="#2b4a5a"/>
+    <text x="908" y="154" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#7e95b4">TARGET</text>
+    <circle cx="930" cy="192" r="24" fill="url(#bannerAvatar)"/>
+    <circle cx="930" cy="186" r="8" fill="#0a1322"/>
+    <path d="M915 207 C916 196 944 196 945 207 Z" fill="#0a1322"/>
+    <text x="966" y="188" font-size="15.5" font-weight="700" fill="#e9f0fb">Target account</text>
+    <text x="966" y="206" font-size="11.5" fill="#8fa4c1">ready for writes</text>
+    <circle cx="1102" cy="160" r="9" fill="#2dd4bf"/>
+    <path d="M1098 160 L1100.5 162.5 L1106 155.5" fill="none" stroke="#07221d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M904 226 H1112" stroke="#22334f"/>
+    <circle cx="912" cy="250" r="4" fill="#2dd4bf"/>
+    <text x="924" y="254" font-size="11.5" fill="#b9c9dd">Signed-in session</text>
+    <text x="908" y="274" font-size="11.5" fill="#7e95b4">Rate-limited · local only</text>
+  </g>
+</svg>

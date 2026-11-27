@@ -1,0 +1,16 @@
+# Local session cookies — treat like a password
+session.json
+*.session.json
+
+# Collected library data
+data/
+
+# Node
+node_modules/
+
+# OS and logs
+.DS_Store
+*.log
+
+# Environment secrets
+.env

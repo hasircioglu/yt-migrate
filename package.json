@@ -1,0 +1,42 @@
+{
+  "name": "yt-migrate",
+  "version": "0.1.0",
+  "description": "Move YouTube subscriptions, Watch Later, liked videos and playlists between Google accounts with zero dependencies.",
+  "type": "module",
+  "bin": {
+    "yt-migrate": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "tools",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check src/cli.mjs && node --check src/innertube.mjs && node --check src/cdp.mjs && node --check src/collect.mjs && node --check src/migrate.mjs && node --check tools/from-curl.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hasircioglu/yt-migrate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hasircioglu/yt-migrate/issues"
+  },
+  "homepage": "https://github.com/hasircioglu/yt-migrate#readme",
+  "keywords": [
+    "youtube",
+    "migrate",
+    "playlists",
+    "subscriptions",
+    "watch-later",
+    "liked-videos",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

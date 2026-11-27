@@ -1,0 +1,30 @@
+{
+  "cookies": [
+    {
+      "name": "SID",
+      "value": "<redacted>",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SAPISID",
+      "value": "<redacted>",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "ytcfg": {
+    "XSRF_TOKEN": "<redacted>",
+    "INNERTUBE_CLIENT_VERSION": "2.00000000.00.00",
+    "VISITOR_DATA": "<redacted>",
+    "SESSION_INDEX": "0"
+  }
+}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="flowTitle flowDesc">
+  <title id="flowTitle">yt-migrate workflow</title>
+  <desc id="flowDesc">Browser session, collect, and migrate stages, all running locally.</desc>
+
+  <defs>
+    <linearGradient id="flowBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1322"/>
+      <stop offset="1" stop-color="#0f1d32"/>
+    </linearGradient>
+    <marker id="flowArrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#4c8dff"/>
+    </marker>
+    <marker id="flowArrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="360" fill="url(#flowBg)"/>
+  <rect x="1" y="1" width="998" height="358" fill="none" stroke="#1d2c44"/>
+  <circle cx="930" cy="20" r="130" fill="#2dd4bf" fill-opacity="0.04"/>
+  <circle cx="80" cy="352" r="110" fill="#4c8dff" fill-opacity="0.05"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="48" y="48" font-size="11" font-weight="700" letter-spacing="2" fill="#6f88a8">LOCAL WORKFLOW</text>
+    <text x="952" y="48" text-anchor="end" font-size="12" fill="#8fa4c1">yt-migrate</text>
+
+    <!-- Stage 1 -->
+    <g>
+      <rect x="48" y="76" width="260" height="204" rx="16" fill="#0f1a2b" stroke="#24344e"/>
+      <rect x="76" y="76" width="52" height="4" rx="2" fill="#4c8dff"/>
+      <rect x="76" y="100" width="44" height="44" rx="11" fill="#142339" stroke="#233a5a"/>
+      <rect x="87" y="113" width="22" height="18" rx="3" fill="none" stroke="#4c8dff" stroke-width="1.8"/>
+      <path d="M87 119 H109" stroke="#4c8dff" stroke-width="1.8"/>
+      <circle cx="91" cy="116" r="1" fill="#4c8dff"/>
+      <circle cx="95" cy="116" r="1" fill="#4c8dff"/>
+      <text x="286" y="102" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#4a6385">01</text>
+      <text x="76" y="180" font-size="20" font-weight="700" fill="#e9f0fb">Browser session</text>
+      <text x="76" y="208" font-size="12" fill="#8fa4c1">Read cookies and ytcfg from a</text>
+      <text x="76" y="226" font-size="12" fill="#8fa4c1">signed-in Chrome tab over CDP.</text>
+      <path d="M76 242 H304" stroke="#1f3048"/>
+      <text x="76" y="262" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#4c8dff">session.json</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g>
+      <rect x="370" y="76" width="260" height="204" rx="16" fill="#0f1a2b" stroke="#24344e"/>
+      <rect x="398" y="76" width="52" height="4" rx="2" fill="#38b6d6"/>
+      <rect x="398" y="100" width="44" height="44" rx="11" fill="#142339" stroke="#233a5a"/>
+      <circle cx="413" cy="113" r="1.7" fill="#38b6d6"/>
+      <rect x="418" y="111" width="15" height="3" rx="1.5" fill="#8fa4c1"/>
+      <circle cx="413" cy="122" r="1.7" fill="#38b6d6"/>
+      <rect x="418" y="120" width="15" height="3" rx="1.5" fill="#8fa4c1"/>
+      <circle cx="413" cy="131" r="1.7" fill="#38b6d6"/>
+      <rect x="418" y="129" width="15" height="3" rx="1.5" fill="#8fa4c1"/>
+      <text x="608" y="102" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#4a6385">02</text>
+      <text x="398" y="180" font-size="20" font-weight="700" fill="#e9f0fb">Collect</text>
+      <text x="398" y="208" font-size="12" fill="#8fa4c1">Page through subscriptions, Watch</text>
+      <text x="398" y="226" font-size="12" fill="#8fa4c1">Later, playlists and likes.</text>
+      <path d="M398 242 H626" stroke="#1f3048"/>
+      <text x="398" y="262" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#38b6d6">source.json</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g>
+      <rect x="692" y="76" width="260" height="204" rx="16" fill="#0f1a2b" stroke="#24344e"/>
+      <rect x="720" y="76" width="52" height="4" rx="2" fill="#2dd4bf"/>
+      <rect x="720" y="100" width="44" height="44" rx="11" fill="#142339" stroke="#233a5a"/>
+      <circle cx="737" cy="117" r="4.5" fill="none" stroke="#2dd4bf" stroke-width="1.8"/>
+      <path d="M729 129 C729 122 745 122 745 129" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="751" cy="124" r="5.5" fill="#2dd4bf"/>
+      <path d="M748.5 124 L750.5 126 L753.5 121.5" fill="none" stroke="#07221d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="930" y="102" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#4a6385">03</text>
+      <text x="720" y="180" font-size="20" font-weight="700" fill="#e9f0fb">Migrate</text>
+      <text x="720" y="208" font-size="12" fill="#8fa4c1">Replay items on the target account</text>
+      <text x="720" y="226" font-size="12" fill="#8fa4c1">with rate limits and retries.</text>
+      <path d="M720 242 H948" stroke="#1f3048"/>
+      <text x="720" y="262" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2dd4bf">YouTube InnerTube API</text>
+    </g>
+
+    <!-- Connectors -->
+    <path d="M314 178 H354" stroke="#4c8dff" stroke-width="3" stroke-linecap="round" marker-end="url(#flowArrowBlue)"/>
+    <path d="M636 178 H676" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" marker-end="url(#flowArrowTeal)"/>
+
+    <text x="500" y="332" text-anchor="middle" font-size="13" fill="#7e95b4">Cookies and library data stay on your machine. Writes go only to YouTube.</text>
+  </g>
+</svg>
