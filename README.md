@@ -71,6 +71,21 @@ npm link
 node src/cli.mjs --help
 ```
 
+### Without the npm registry
+
+You do not need an npm account or a published package. Install straight from GitHub:
+
+```bash
+npx --yes github:hasircioglu/yt-migrate --help
+npm i -g github:hasircioglu/yt-migrate
+```
+
+Or install the packaged tarball attached to the release:
+
+```bash
+npm i -g https://github.com/hasircioglu/yt-migrate/releases/download/v0.1.0/yt-migrate-0.1.0.tgz
+```
+
 ## Quick start
 
 The migration uses two sessions: one for reading the source account, one for writing to the target. Take the first session while the **source** account is active, then switch accounts in Chrome and take a fresh session before migrating.
